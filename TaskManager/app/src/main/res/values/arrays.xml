@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Array for Task Priority Spinner -->
+    <string-array name="priority_array">
+        <item>Basse</item>
+        <item>Moyenne</item>
+        <item>Haute</item>
+    </string-array>
+
+    <!-- Array for Task Status Spinner -->
+    <string-array name="status_array">
+        <item>À faire</item>
+        <item>En cours</item>
+        <item>Terminée</item>
+    </string-array>
+
+    <!-- Filter Arrays (Include "Tout" option) -->
+    <string-array name="status_filter_array">
+        <item>Tout</item>
+        <item>À faire</item>
+        <item>En cours</item>
+        <item>Terminée</item>
+    </string-array>
+
+    <string-array name="priority_filter_array">
+        <item>Tout</item>
+        <item>Basse</item>
+        <item>Moyenne</item>
+        <item>Haute</item>
+    </string-array>
+</resources>

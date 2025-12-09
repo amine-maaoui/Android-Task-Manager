@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_blue">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_red">#F44336</color>
+    <color name="accent_orange">#FF9800</color>
+    <color name="accent_yellow">#FFC107</color>
+
+    <!-- Priority Colors -->
+    <color name="priority_high">#F44336</color>
+    <color name="priority_medium">#FF9800</color>
+    <color name="priority_low">#4CAF50</color>
+
+    <!-- Status Colors -->
+    <color name="status_todo">#9E9E9E</color>
+    <color name="status_in_progress">#FF9800</color>
+    <color name="status_done">#4CAF50</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="grey_light">#FAFAFA</color>
+    <color name="grey">#9E9E9E</color>
+    <color name="grey_dark">#424242</color>
+
+    <!-- Background -->
+    <color name="background">#F5F5F5</color>
+</resources>
